@@ -1,16 +1,16 @@
-Epic Link:https://centerfieldmedia.atlassian.net/browse/CF-5883
+# Epic Link:https://centerfieldmedia.atlassian.net/browse/CF-5883
 
-Team Members : Artem, Oscar, Tommy, Bhumika 
+## Team Members : Artem, Oscar, Tommy, Bhumika 
 
-Initial Delivery Date : 3/9
+## Initial Delivery Date : 3/9
 
-Assumptions: 
+**Assumptions: **
 - Team members working full capacity (Artem:64  Oscar: 50  Tommy: 64)
 - Dedicated QA to test stories each sprint
 
-Updated Delivery date : 3/30 (new stories added to backlog + Artem on sick leave for 3 days + Bhumika left )
+**Updated Delivery date** : 3/30 (new stories added to backlog + Artem on sick leave for 3 days + Bhumika left )
 
-Sprint  3 notes : Oscar & Artem got pulled off to work on ATT (DOC team for 2 days )
+**Sprint  3 notes** : Oscar & Artem got pulled off to work on ATT (DOC team for 2 days )
 
 
 
