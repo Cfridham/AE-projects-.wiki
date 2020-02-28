@@ -1,6 +1,7 @@
-# Epic Link: https://centerfieldmedia.atlassian.net/browse/CF-6912
-# https://centerfieldmedia.atlassian.net/browse/CF-6911
-# https://centerfieldmedia.atlassian.net/browse/CF-6913
+# Epic Link: 
+https://centerfieldmedia.atlassian.net/browse/CF-6912
+https://centerfieldmedia.atlassian.net/browse/CF-6911
+https://centerfieldmedia.atlassian.net/browse/CF-6913
 
 ## Team Members: Andrew , Christian , Henry, Eugene
 
@@ -8,5 +9,8 @@
 Assumptions: Henry (50) & Andrew(64) on full capacity 
 
 Sprint 2 Notes : Andrew on track, Christian moved to Frontier, QA not started yet
-Sprint 3 Notes:  Henry joined , will be working on spikes (SCB SMS +1) 
+Sprint 3 Notes: 
+*  Henry joined , will be working on spikes (SCB SMS +1) 
+* Andrew/Oscar found out new requirement which needs to be addressed first, Dugout stories will be moved to backlog for now. "the DEM web api is not meant to be exposed publicly, so we need to create an intermediary webapi that is between that and dugout/any other frontend that uses the data it provides similar to this repo https://github.com/centerfieldmedia/Centerfield.ComplianceUI
+
 
