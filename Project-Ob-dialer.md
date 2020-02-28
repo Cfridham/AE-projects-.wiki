@@ -11,10 +11,10 @@
 ##  Updated Delivery date : 
 3/30 (new stories added to backlog + Artem on sick leave for 3 days + Bhumika left )
 
-**Sprint  3 notes** 
+## **Sprint  3 notes** 
  Oscar & Artem got pulled off to work on ATT (DOC team for 2 days )
 
-**Sprint 4 notes ** : 
+## **Sprint 4 notes **  
 Tommy got pulled out to work (2-3 days ) on high priority task (ATT TV promotions )
 
 ## Updated Delivery Date : 4/7
