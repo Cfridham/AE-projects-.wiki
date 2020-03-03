@@ -17,6 +17,7 @@ https://centerfieldmedia.atlassian.net/browse/CF-5883
 
 ## **Sprint 4 notes **  Updated Delivery Date : 4/7
 Tommy got pulled out to work (2-3 days ) on high priority task (ATT TV promotions )
+Henry Oh picked up a story and will be working on this project for 2 weeks 
 
 ## 
 
