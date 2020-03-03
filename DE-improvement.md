@@ -16,6 +16,14 @@ Andrew on track, Christian moved to Frontier, QA not started yet
 * Andrew working on injected task 
 * Henry Oh pulled out of project for 2 weeks. DE improvement epic on hold for now . Andrew will keep working on his stories.
 
+testing efforts :
+Env needed : stg1
+Eugene will work on this and call scoring (on and off )
+DecisionmanagementAPI- tested and deployed first 
+Ringcenter- 2nd priority
+CF 7303- CF-8201 - 3rd priority
+
+
 ## Updated Delivery Date: 
 
 
