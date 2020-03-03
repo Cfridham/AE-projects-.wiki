@@ -16,5 +16,6 @@ Andrew on track, Christian moved to Frontier, QA not started yet
 * Andrew working on injected task 
 * Henry Oh pulled out of project for 2 weeks. DE improvement epic on hold for now . Andrew will keep working on his stories.
 
+## Updated Delivery Date: 
 
 
