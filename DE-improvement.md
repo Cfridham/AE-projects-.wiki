@@ -22,8 +22,9 @@ Eugene will work on this and call scoring (on and off )
 * DecisionmanagementAPI- tested and deployed first 
 * Ringcenter- 2nd priority
 * CF 7303- CF-8201 - 3rd priority
-
-
+--------------------------------------------------------------------------------------------------------
+- CF-6912 can be pushed to prod - need stg 1 for regression but stg 3 for testing- Need review after testing 
+- Cf-6913 - need break it down and can ne pushed to prod 
 ## Updated Delivery Date: 
 
 
