@@ -25,6 +25,10 @@ Eugene will work on this and call scoring (on and off )
 --------------------------------------------------------------------------------------------------------
 - CF-6912 can be pushed to prod - need stg 1 for regression but stg 3 for testing- Need review after testing 
 - Cf-6913 - need break it down and can ne pushed to prod 
+
+--------------------------------------------------------------------------------------------------------------
+4/7/2020 Update (henry oh still working on Proj OB dialer and injected tasks )
+-CF-6912- feedback/review meeting on 4/16
 ## Updated Delivery Date: 
 
 
